@@ -1,0 +1,1 @@
+Our idea is to create a simple and easy to use password manager/generator. The normal features include creating, deleting and editing passwords, as well as generating random passwords for your accounts and displaying them in a list format with sorting and filtering for easier navigation.
