@@ -10,7 +10,7 @@ A simple password manager lets you securely store, edit, and delete passwords in
 •	Create, delete, edit and safe passwords
 •	Generate random passwords
 •	Find them in the list by sorting and filtering them
-# Additional features we would like to add:
+## Additional features we would like to add:
 ### Entering ChaosMode
 Our potential little twist is a feature we call ChaosMode. Before accessing it, the user gets a warning dialogue, that chaos mode can and will mess with their passwords and lists in an unexpected way. 
 Not decided yet but ideas include:
