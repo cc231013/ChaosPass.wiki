@@ -1,0 +1,1 @@
+A simple password manager lets you securely store, edit, and delete passwords in organized boxes, generate strong passwords, and apply changes easily.
