@@ -13,7 +13,8 @@ A simple password manager lets you securely store, edit, and delete passwords in
 ## Additional features we would like to add:
 ### Entering ChaosMode
 Our potential little twist is a feature we call ChaosMode. Before accessing it, the user gets a warning dialogue, that chaos mode can and will mess with their passwords and lists in an unexpected way. 
-* Not decided yet but ideas include:
+
+Not decided yet but ideas include:
 * 	On generating a password, overwrite an existing password randomly.
 * 	On shake/drop the phone deleting a random password. 
 * 	Mixing up usernames
