@@ -7,14 +7,14 @@ Users, who enjoy experimenting with unconventional or chaotic systems for fun or
 # Use Case
 A simple password manager lets you securely store, edit, and delete passwords in organized boxes, generate strong passwords, and apply changes easily.
 # MVP
-•	Create, delete, edit and safe passwords
-•	Generate random passwords
-•	Find them in the list by sorting and filtering them
+* •	Create, delete, edit and safe passwords
+* •	Generate random passwords
+* •	Find them in the list by sorting and filtering them
 ## Additional features we would like to add:
 ### Entering ChaosMode
 Our potential little twist is a feature we call ChaosMode. Before accessing it, the user gets a warning dialogue, that chaos mode can and will mess with their passwords and lists in an unexpected way. 
-Not decided yet but ideas include:
-o	On generating a password, overwrite an existing password randomly.
-o	On shake/drop the phone deleting a random password. 
-o	Mixing up usernames
-•	Biometric Authentication
+**Not decided yet but ideas include:**
+* o	On generating a password, overwrite an existing password randomly.
+* o	On shake/drop the phone deleting a random password. 
+* o	Mixing up usernames
+### Biometric Authentication
