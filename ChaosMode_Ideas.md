@@ -4,4 +4,5 @@
 4. The text field moves away every 1/ 2 seconds which makes it harder to type/ hit
 5. Blinking eye when entering detailed view in password section (spamming on/ off)
 6. Randomised order of the entries, but gets randomised all the time, plus randomised order inside of the detailed view
+7. Many Eyes on the screen in random order but only one works in order to view the password
 
