@@ -10,10 +10,10 @@ The intervieweer leads the user through the tasks, while the observer takes note
 # Hypothesis/Questions
 
 * How easily can users create, edit, and delete entries in the app?
-* Are users able to navigate through the app without confusion?
 * Do users notice and utilize advanced features, such as the password generator or clipboard copy?
 * Are users overwhelmed by the app's interface or the number of steps required for tasks?
 * How do users react to Chaos Mode features? Are they engaging or frustrating?
+* Are there design elements or interactions that users find unclear or unintuitive?
 
 
 # Methods of Data Collection
