@@ -19,7 +19,7 @@ Someone can tell if the ChaosMode is activated, by the application changing it's
 4. The cancle-button works only after pressing the yes-button a specific amount of times in order for it to work or if you press the cancel button in the edit view, you have to wait between 5 to 20 seconds.
 
 ### Detailed View
-1. You can see the entry but in order to see the password you have to complete one of six different Mini Games
+1. You can see the entry but in order to see the password you have to complete one of six different Mini Games. Beneath every Mini Game, there is a question mark button, that gives you a hint on what to do.
 * Catch Me If You Can
 > The password is changing it's position very fast and you have to click it, in order to save to the clipboard. 
 * Field Clicker
