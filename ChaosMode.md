@@ -20,5 +20,16 @@ Someone can tell if the ChaosMode is activated, by the application changing it's
 
 ### Detailled View
 1. You can see the entry but in order to see the password you have to complete one of six different Mini Games
-* skjfhksjfhkjsdf
+* Catch Me If You Can
+> The password is changing it's position very fast and you have to click it, in order to save to the clipboard. 
+* Field Clicker
+> Click an amount of time in order to show the password
+* Icon Guess
+> One of six eyes will reveal the password after each wrong guess, the icons get randomized again. Good luck finding it.
+* Michail Says
+> You get four random color boxes that will be seen for a couple of seconds. Afterwards you have to click the colors in the right order, for you to see your password. If you fail, you can restart the mini game.
+* Trivia
+> Test you knowledge by solving a quiz in order to see your password.
+* Type Race
+> Type in a random generated string, before it gets out of the screen. If you're too slow, a new string will be generated.
 
