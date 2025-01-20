@@ -1,11 +1,11 @@
-#Testing Protocol
+# Testing Protocol
 
 For testing ChaosPass we decided on a task based user-testing approach were we time and observe our users, as well as relying on post task SEQ, s and a short interview at the end. With the feedback that we gather as well as the task - times and observations we will try to improve the usability of our application.
 
 The testing will be done as followed:
 The intervieweer leads the user through the tasks, while the observer takes notes and times the user. After each task the interviewer asks the user to answer the SEQ and if the user had any problems/concerns/comments while completing the task, then th next task will be started. After all tasks are complete the interviewer asks our three questions for the interview.
 
-#Tasks
+# Tasks
 
 ## Task 1:
 Read the instructions carefully!
