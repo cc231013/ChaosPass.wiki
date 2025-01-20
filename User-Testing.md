@@ -7,6 +7,20 @@ For testing ChaosPass we decided on a task based user-testing approach were we t
 The testing will be done as followed:
 The intervieweer leads the user through the tasks, while the observer takes notes and times the user. After each task the interviewer asks the user to answer the SEQ and if the user had any problems/concerns/comments while completing the task, then th next task will be started. After all tasks are complete the interviewer asks our three questions for the interview.
 
+# Methods of Data Collection
+* think-aloud method: Think-aloud data reveals the user's thought process
+and perceptions, helping identify misunderstandings or confusion about
+specific features.
+* time: Time data will be used to measure the efficiency of Spotify’s interface.
+Shorter times suggest an intuitive, user-friendly design, while longer times
+indicate potential usability issues.
+* interview:  Interview data offers insights into users' overall impressions and
+satisfaction with Spotify’s features.
+* SEQ:  SEQ data provides immediate feedback that can show how easy
+users found the task to be.
+* observation:  Observational data adds context to user interactions,
+providing insights into hesitations, frustrations, or ease o
+
 # Tasks
 These are our tasks for the user testing. Each of the tasks will be done in the normal mode and then also in the ChaosMode.
 
