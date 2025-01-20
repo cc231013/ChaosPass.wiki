@@ -1,6 +1,6 @@
 # Testing Protocol
 
-For testing ChaosPass we decided on a task based user-testing approach were we time and observe our users, as well as relying on post task SEQ, s and a short interview at the end. With the feedback that we gather as well as the task - times and observations we will try to improve the usability of our application.
+For testing ChaosPass we decided on a task based user-testing approach were we time and observe our users, as well as relying on post task SEQ´s and a short interview at the end. With the feedback that we gather as well as the task - times and observations we will try to improve the usability of our application.
 
 
 
