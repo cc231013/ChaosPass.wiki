@@ -2,6 +2,8 @@
 
 For testing ChaosPass we decided on a task based user-testing approach were we time and observe our users, as well as relying on post task SEQ, s and a short interview at the end. With the feedback that we gather as well as the task - times and observations we will try to improve the usability of our application.
 
+
+
 The testing will be done as followed:
 The intervieweer leads the user through the tasks, while the observer takes notes and times the user. After each task the interviewer asks the user to answer the SEQ and if the user had any problems/concerns/comments while completing the task, then th next task will be started. After all tasks are complete the interviewer asks our three questions for the interview.
 
@@ -10,28 +12,31 @@ These are our tasks for the user testing. Each of the tasks will be done in the 
 
 ## Task 1:
 Create a new entry containing the following entries:
-•	Your favourite platform
-•	Your Username
-•	Create either a self-made password or a generated password
-•	Save the entry
+* Your favourite platform
+* Your Username
+* Create either a self-made password or a generated password
+* Save the entry
 
 
 ## Task 2:
 
 Please complete the following tasks:
-* •	Open your newly created entry and change the information
-* •	Save the entry
-* •	(only in normal mode: Copy the password to the clip board)
+* Open your newly created entry and change the information
+* Save the entry
+* (only in normal mode: Copy the password to the clip board)
 
 ## Task 3:
 Please complete the following tasks
-* •	Create another entry with the same steps as in Task 1 (only in normal mode: but paste the saved password and save the entry)
-* •	Search for one of your two entries in the search bar
-* •	Delete one of the entries
+* Create another entry with the same steps as in Task 1 (only in normal mode: but paste the saved password and save the entry)
+* Search for one of your two entries in the search bar
+* (Only in normal mode: Try to) Delete one of the entries
 
 # Interview Questions
 
 
+* Can you describe your experience navigating through the app? Were there any features or sections that you found difficult to use or understand?
+* Which feature of the app did you find the most interesting, and why? Is there a feature you wish worked differently?
+* How did using the app make you feel? Were there moments where you felt frustrated, satisfied, or surprised?
 
 
 # Qualitative Data Analysis
