@@ -19,7 +19,7 @@ satisfaction with Spotify’s features.
 * SEQ:  SEQ data provides immediate feedback that can show how easy
 users found the task to be.
 * observation:  Observational data adds context to user interactions,
-providing insights into hesitations, frustrations, or ease o
+providing insights into hesitations, frustrations, or ease of use.
 
 # Tasks
 These are our tasks for the user testing. Each of the tasks will be done in the normal mode and then also in the ChaosMode.
