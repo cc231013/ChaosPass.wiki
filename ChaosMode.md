@@ -18,7 +18,7 @@ Someone can tell if the ChaosMode is activated, by the application changing it's
 3. The save-button only saves the password by cicking "No". You can infinitely click the yes-button, but everytime you press it, the dialogue box changes it postion.
 4. The cancle-button works only after pressing the yes-button a specific amount of times in order for it to work or if you press the cancel button in the edit view, you have to wait between 5 to 20 seconds.
 
-### Detailled View
+### Detailed View
 1. You can see the entry but in order to see the password you have to complete one of six different Mini Games
 * Catch Me If You Can
 > The password is changing it's position very fast and you have to click it, in order to save to the clipboard. 
