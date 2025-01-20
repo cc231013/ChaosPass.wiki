@@ -7,6 +7,15 @@ For testing ChaosPass we decided on a task based user-testing approach were we t
 The testing will be done as followed:
 The intervieweer leads the user through the tasks, while the observer takes notes and times the user. After each task the interviewer asks the user to answer the SEQ and if the user had any problems/concerns/comments while completing the task, then th next task will be started. After all tasks are complete the interviewer asks our three questions for the interview.
 
+# Hypothesis/Questions
+
+* How easily can users create, edit, and delete entries in the app?
+* Are users able to navigate through the app without confusion?
+* Do users notice and utilize advanced features, such as the password generator or clipboard copy?
+* Are users overwhelmed by the app's interface or the number of steps required for tasks?
+* How do users react to Chaos Mode features? Are they engaging or frustrating?
+
+
 # Methods of Data Collection
 * think-aloud method: Think-aloud data reveals the user's thought process
 and perceptions, helping identify misunderstandings or confusion about
