@@ -2,7 +2,9 @@
 Our idea is to create a simple and easy to use password manager/generator. The normal features include creating, deleting and editing passwords, as well as generating random passwords for your accounts and displaying them in a list format with sorting and filtering for easier navigation.
 # Target User
 Users who want to organize and store their password in a convenient and easy to access way.
-or
+
+or:
+
 Users, who enjoy experimenting with unconventional or chaotic systems for fun or out of curiosity and thrive on high-risk scenarios.
 # Use Case
 A simple password manager lets you securely store, edit, and delete passwords in organized boxes, generate strong passwords, and apply changes easily.
