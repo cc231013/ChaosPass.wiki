@@ -20,5 +20,5 @@ Someone can tell if the ChaosMode is activated, by the application changing it's
 
 ### Detailled View
 1. You can see the entry but in order to see the password you have to complete one of six different Mini Games
-> slfhsjdfhsd
+* skjfhksjfhkjsdf
 
