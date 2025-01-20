@@ -11,4 +11,14 @@ Someone can tell if the ChaosMode is activated, by the application changing it's
 2. Random switch betweeen upper and lower case on input
 3. Searching not for the entries but for characters in password
 4. Swiping does not copy to clipboard but makes the entry invisible but still clickable
-5. 
+
+### Add Screen
+1. After every letter typed in, the text field changes either color, position, rotation or all of them.
+2. The "Generate Password" button does generate a random password, but also changes the order of the text fields randomly
+3. The save-button only saves the password by cicking "No". You can infinitely click the yes-button, but everytime you press it, the dialogue box changes it postion.
+4. The cancle-button works only after pressing the yes-button a specific amount of times in order for it to work.
+
+### Detailled View
+1. You can see the entry but in order to see the password you have to complete one of six different Mini Games
+> slfhsjdfhsd
+
