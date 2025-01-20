@@ -5,7 +5,7 @@ Users who want to organize and store their password in a convenient and easy to 
 
 or:
 
-Users, who enjoy experimenting with unconventional or chaotic systems for fun or out of curiosity and thrive on high-risk scenarios.
+Users, who enjoy experimenting with unconventional or chaotic systems for fun or out of curiosity and thrive on completing challenges.
 # Use Case
 A simple password manager lets you securely store, edit, and delete passwords in organized boxes, generate strong passwords, and apply changes easily.
 # MVP
@@ -20,5 +20,7 @@ Not decided yet but ideas include:
 * 	On generating a password, overwrite an existing password randomly.
 * 	On shake/drop the phone deleting a random password. 
 * 	Mixing up usernames
+
+You can find more information on the ChaosMode page.
 ### Biometric Authentication
 To make the app more convenient, we would like to add biometric authentication to offer users a easier way to securely access their passwords.
