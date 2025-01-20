@@ -8,35 +8,31 @@ The intervieweer leads the user through the tasks, while the observer takes note
 # Tasks
 
 ## Task 1:
-Read the instructions carefully!
 Create a new entry containing the following entries:
 •	Your favourite platform
 •	Your Username
 •	Create either a self-made password or a generated password
 •	Save the entry
-Please narrate to us your thought process!
+
 
 ## Task 2:
-Read the instructions carefully!
+
 Please complete the following tasks:
 •	Open your newly created entry and change the information
 •	Save the entry
 •	Copy the password to the clip board
-Please narrate to us your thought process!
 
 ## Task 3:
-Read the instructions carefully!
 Please complete the following tasks
 •	Create another entry with the same steps as in Task 1 but paste the saved password and save the entry
 •	Search for one of your two entries in the search bar
 •	Delete one of the entries
-Please narrate to us your thought process!
 
 # Interview Questions
 
 
 
 
-#Qualitative Data Analysis
+# Qualitative Data Analysis
 
-#Quantitative Data Analysis
+# Quantitative Data Analysis
