@@ -52,7 +52,7 @@ Please complete the following tasks:
 Please complete the following tasks
 * Create another entry with the same steps as in Task 1 (only in normal mode: but paste the saved password and save the entry)
 * Search for one of your two entries in the search bar
-* (Only in ChaosMode: Try to) Delete one of the entries
+* (Only in normal mode: Try to) Delete one of the entries
 
 # Interview Questions
 
@@ -70,6 +70,25 @@ Please complete the following tasks
 * > This User was especially annoyed of the non existing possibility to delete entries in the ChaosMode.
 
 ## User 2
+* > User 2 thought, that the normal mode of the application was very understandable and easy to handle.
+* > However, the user found the search bar not so clear, since his first interaction was to search for an entry, instead of creating one. 
+* > To change this issue, we changed the text in the search bar from "Search by Site Name" to "Search Entry by Site Name", in order to make it more clear what the user is supposed to use the search bar for. 
+* > In ChaosMode the user did not find any satisfaction but a lot of anger and surprises (In a good way).
 
+## User 3
+* > The third user did not have any problem with editing his entry, but thought that the "save to clipboard" feature was not so easy to find.
+* > To solve that problem, we added a clipboard icon to show the user, that he can click the icon, in order to save the password/ user to the clipboard. We also made it more clear to the user, that it is possible to only swipe the entry to the right by adding a small but visible text that says "Swipe right to copy the password >>>".
+* > The user also mentioned, that the add button might be too small, since he also searched for something in the search bar, therefore we made the add button more visible. 
+* > The same as the first and second user, the third user was also frustrated and amazed by the ChaosMode.
+
+## User 4
+* > User 4 appreciated the simpleness of the app.
+* > Regarding the ChaosMode, the user appreciated the fact, that being a "rebel" and do the exact opposite of what the application wants you to do, gives you a good advantage in using the ChaosMode.
+* > The Minigames are a nice way to gamify a "boring" password manager. 
+
+## User 5
+* > The fifth user had no problems in navigating through the app. Even if she firstly clicked on the wrong buttons, she quickly adapted and chose the right procedures.
+* >  She thought of the design that it was straightforward and easy to understand
+* > During the ChaosMode there were some overwhelming moments for the user but in the end she described it as a satisfaction upon completing the minigames, in order to get to the password.
 
 # Quantitative Data Analysis
