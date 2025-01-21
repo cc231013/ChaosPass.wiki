@@ -52,7 +52,7 @@ Please complete the following tasks:
 Please complete the following tasks
 * Create another entry with the same steps as in Task 1 (only in normal mode: but paste the saved password and save the entry)
 * Search for one of your two entries in the search bar
-* (Only in normal mode: Try to) Delete one of the entries
+* (Only in ChaosMode: Try to) Delete one of the entries
 
 # Interview Questions
 
