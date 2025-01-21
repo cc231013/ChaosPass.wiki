@@ -63,7 +63,7 @@ Please complete the following tasks
 
 
 # Qualitative Data Analysis
-## User 1
+## ## User 1
 * > Upon testing ChaosPass the User was slightly annyoed that in the edit view, the all the text fields looked clickable/ editable.
 * > Therefore we made a slight change, by making it possible to save the username to the clipboard as well as making the input fields look more neutral.
 * > The ChaosMode was, as intended, a very frustrating but also a fun feature, that the user enjoyed.
