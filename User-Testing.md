@@ -62,7 +62,7 @@ Please complete the following tasks
 * How did using the app make you feel? Were there moments where you felt frustrated, satisfied, or surprised?
 
 
-# Qualitative Data Analysis
+# Qualitative Data Analysis for in person testing results
 ## User 1
 * > Upon testing ChaosPass the User was slightly annyoed that in the edit view, the all the text fields looked clickable/ editable.
 * > Therefore we made a slight change, by making it possible to save the username to the clipboard as well as making the input fields look more neutral.
@@ -91,4 +91,13 @@ Please complete the following tasks
 * >  She thought of the design that it was straightforward and easy to understand
 * > During the ChaosMode there were some overwhelming moments for the user but in the end she described it as a satisfaction upon completing the minigames, in order to get to the password.
 
-# Quantitative Data Analysis
+# Quantitative Data Analysis for in person testing results
+
+## SEQ Scores and Time
+For the in person testing we had the opportunity to time the participants and use the Task Completion Times for our research. 
+![Average SEQs](https://github.com/user-attachments/assets/e33434f8-ac01-487f-93cc-b154c41d713f)
+![Average Time Comparison](https://github.com/user-attachments/assets/99a01ba7-7443-48e9-b435-c70d070445b7)
+
+
+
+We used the average times and scores for these graphs, to affirm our assumption that the ChaosMode would receive lower SEQ scores and it would take users longer to complete the tasks. For our goal of the user research these results were expected and the feedback of users was needed to set these results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be bettered. But the feedback we got from the participants was mostly positive. Therefore we could confirm that the ChaosMode was challenging but not fructrating to a degree that puts users off. 
