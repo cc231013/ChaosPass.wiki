@@ -101,4 +101,4 @@ We used the average times and scores for these graphs, to affirm our assumption 
 
 ![Average SEQ Scores CN](https://github.com/user-attachments/assets/ca7879d9-8510-473b-8de7-01a5eab4d5ce)
 
-For us these results were expected and the feedback of users was needed to set these results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be improved. But the feedback we got from the participants was mostly positive. Therefore we could confirm that the ChaosMode was challenging but not fructrating to a degree that puts users off. 
+For us these results were expected and the feedback of users was needed to set these results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be improved. But the feedback we got from the participants was mostly positive. Therefore we could confirm that the ChaosMode was challenging but not frustrating to a degree that was offputting for users. 
