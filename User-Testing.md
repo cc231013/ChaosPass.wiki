@@ -95,9 +95,10 @@ Please complete the following tasks
 
 ## SEQ Scores and Time
 For the in person testing we had the opportunity to time the participants and use the Task Completion Times for our research. 
-![Average SEQs](https://github.com/user-attachments/assets/e33434f8-ac01-487f-93cc-b154c41d713f)
-![Average Time Comparison](https://github.com/user-attachments/assets/99a01ba7-7443-48e9-b435-c70d070445b7)
+We used the average times and scores for these graphs, to affirm our assumption that the ChaosMode would receive lower SEQ scores and it would take users longer to complete the tasks. 
 
+![RplotTCT](https://github.com/user-attachments/assets/223a517b-d2e0-42fe-aa66-2b5e46d4ae94)
 
+![Average SEQ Scores CN](https://github.com/user-attachments/assets/ca7879d9-8510-473b-8de7-01a5eab4d5ce)
 
-We used the average times and scores for these graphs, to affirm our assumption that the ChaosMode would receive lower SEQ scores and it would take users longer to complete the tasks. For our goal of the user research these results were expected and the feedback of users was needed to set these results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be bettered. But the feedback we got from the participants was mostly positive. Therefore we could confirm that the ChaosMode was challenging but not fructrating to a degree that puts users off. 
+For us these results were expected and the feedback of users was needed to set these results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be improved. But the feedback we got from the participants was mostly positive. Therefore we could confirm that the ChaosMode was challenging but not fructrating to a degree that puts users off. 
