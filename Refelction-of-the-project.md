@@ -15,7 +15,7 @@ Katharina
 
 > Once we actually started the active developement it all went realtively smooth, the initial application was done very quickly, because we wanted to implement the ChaosMode, which at this point was only a posssible feature in our plan. And our first prototype worked as expected. None of us had ever worked with encryption before, so it was a little bit of a hassle to find out how exactly it works, and how we can make it as userfriendly as possible without comprimising security too much. 
 
-I worked on the initial screen design, with the colours and the layout and then provided the first structure of our code base. The ChaosMode was a real team effort, since it took a lot of debugging and fixing for us to make it work as we imagined it. Since Github did not want to cooperate with us in the intended way, we had to work within the same files, which was not ideal, but it worked for us. 
+> I worked on the initial screen design, with the colours and the layout and then provided the first structure of our code base. The ChaosMode was a real team effort, since it took a lot of debugging and fixing for us to make it work as we imagined it. Since Github did not want to cooperate with us in the intended way, we had to work within the same files, which was not ideal, but it worked for us. 
 
 
 
