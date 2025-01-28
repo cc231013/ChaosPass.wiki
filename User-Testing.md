@@ -62,7 +62,12 @@ Please complete the following tasks
 * How did using the app make you feel? Were there moments where you felt frustrated, satisfied, or surprised?
 
 
-# Qualitative Data Analysis for in person testing results
+# Demographics
+
+We had 9 participants, 5 of which were in person and four over the online form. The participants were between 20 and 36 years old, with an average age of  23. Of our 5 in-person users 4 were male, 1 was female. All of the online form respondents were male. Due to the differences in the testing procedures, eg. no timing or observing for online respondents, we decided to evaluate the groups seperately. 
+
+
+# Qualitative Data Analysis - In-Person Testing
 ## User 1
 * > Upon testing ChaosPass the User was slightly annyoed that in the edit view, the all the text fields looked clickable/ editable.
 * > Therefore we made a slight change, by making it possible to save the username to the clipboard as well as making the input fields look more neutral.
@@ -91,7 +96,7 @@ Please complete the following tasks
 * >  She thought of the design that it was straightforward and easy to understand
 * > During the ChaosMode there were some overwhelming moments for the user but in the end she described it as a satisfaction upon completing the minigames, in order to get to the password.
 
-# Quantitative Data Analysis for in person testing results
+# Quantitative Data Analysis - In-Person Testing
 
 ## SEQ Scores and Time
 For the in person testing we had the opportunity to time the participants and use the Task Completion Times for our research. 
@@ -101,4 +106,15 @@ We used the average times and scores for these graphs, to affirm our assumption 
 
 ![Average SEQ Scores CN](https://github.com/user-attachments/assets/ca7879d9-8510-473b-8de7-01a5eab4d5ce)
 
-For us these results were expected and the feedback of users was needed to set the results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be improved. But the feedback we got from the participants was mostly positive. Therefore we could confirm that the ChaosMode was challenging but not frustrating to a degree that was offputting for users. 
+For us, these results were expected and the feedback of users was needed to set the results into context, since under normal circumstances lower scores and longer times would point to areas where ease of use could be improved. But the feedback we got from the participants was mostly positive. 
+Therefore we could confirm that the ChaosMode was challenging but not frustrating to a degree that was offputting for users. 
+
+# User Feedback - Online Form
+
+We also had the chance to add our working .apk to the spreadsheet provided by the lecturer, for the portuguese students to test. We got feedback from them on our google form, where we asked them to perform the same tasks as for the in-person testing as well as answer the interview questions. 
+We had 4 people who tested our application and then gave feedback over our google form. 
+
+We once again compared the SEQ Score for both of the modes. The average score over all three tasks for the normal mode tasks was 4,3 and for the ChaosMode tasks 2,1. So it seems for the users the first batch of tasks was actually easier, which could be explained by the fact that all of them were tried consecutevly, meaning the user had more experience with the layout of the application the second time arround. In the Feedback section we got helpful information about how we yould improve the application further. 
+One of the users mentioned, that nowhere in the app it is written how the application works (e.g. where is the data stored?),so he does not feel like this application is secure enough for passwords. We also got asked what the icon in the top corners is for. 
+
+To account for both of these we decided to add an information field when clicking the top icon to get more information about our application and account for the issue with the unclickable icon. 
