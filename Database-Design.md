@@ -1,13 +1,5 @@
-<html>
-<body>
-<!--StartFragment--><h3><strong>Entity: <code>password</code></strong></h3>
-Column Name | Data Type | Constraints
--- | -- | --
-id | INTEGER | PRIMARY KEY, AUTOINCREMENT
-siteName | TEXT | NOT NULL
-username | TEXT | NOT NULL
-password | TEXT | NOT NULL (Stored encrypted)
+# Diagram
 
-<!--EndFragment-->
-</body>
-</html>
+![{286D9A37-1FA7-4AAE-B9A2-571E9D3533BC}](https://github.com/user-attachments/assets/d54eb76f-dbdf-47c6-8df5-922211083cad)
+
+Our Database Design is very minimalistic, since we only had the password entries to consider.
